@@ -1,0 +1,38 @@
+# Licencia de la documentación
+
+El método y la documentación de este repositorio están licenciados bajo
+**Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**.
+
+Esto cubre, entre otros:
+
+- `METODO.md`
+- `PLAYBOOK.md`
+- `QA.md`
+- `LEEME.md`
+- `PLANTILLAS/`
+- `docs/`
+- `assets/`
+- el texto del `README.md`
+
+Podés compartir y adaptar este material para cualquier propósito, incluso
+comercial, siempre que des atribución adecuada, incluyas un enlace a la
+licencia e indiques si hiciste cambios.
+
+Texto completo de la licencia:
+https://creativecommons.org/licenses/by/4.0/legalcode.es
+
+Resumen legible:
+https://creativecommons.org/licenses/by/4.0/deed.es
+
+## Atribución sugerida
+
+> Basado en **Briefs**, de Damian Quevedo
+> (https://github.com/damianquevedo2000-stack/briefs), bajo licencia CC BY 4.0.
+
+## Alcance
+
+- El **código** (`scripts/`, agentes e instaladores) usa la licencia MIT del
+  archivo [`LICENSE`](LICENSE).
+- Los **libros** y las **guías producidas** con el método no forman parte de
+  este repositorio ni se relicencian aquí. Cada obra conserva los derechos de
+  su autor y editorial.

@@ -1,0 +1,37 @@
+# Dependencias
+node_modules/
+package-lock.json.bak
+
+# Entornos y secretos
+.env
+.env.*
+opencode.json
+*.key
+*.pem
+
+# Libros y guías producidas (derechos de autor)
+*.pdf
+*.epub
+*.mobi
+book.json
+guide.html
+guia-*.html
+guia-*.pdf
+
+# Salidas de build
+dist/
+out/
+build/
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Temporal
+tmp/
+.cache/
