@@ -1,0 +1,4 @@
+id,capitulo,pagina_libro,titulo_original,tipo,redibujar,decision_que_habilita,estado,nota
+F01,{{CAP}},{{PÁGINA}},{{TÍTULO_ORIGINAL}},{{TIPO}},sí,{{DECISIÓN}},pendiente,{{NOTA}}
+F02,{{CAP}},{{PÁGINA}},{{TÍTULO_ORIGINAL}},{{TIPO}},sí,{{DECISIÓN}},pendiente,{{NOTA}}
+F03,{{CAP}},{{PÁGINA}},{{TÍTULO_ORIGINAL}},{{TIPO}},no,—,descartada,{{MOTIVO}}

@@ -1,0 +1,43 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  markdown:
+    name: Markdown y scripts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar
+        uses: actions/checkout@v4
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validar tablas Markdown
+        run: node scripts/check-tables.js
+
+      - name: Comprobar sintaxis de los scripts
+        run: |
+          for f in scripts/*.js; do
+            node --check "$f"
+          done
+
+      - name: Detectar rutas personales
+        run: |
+          if grep -rInE 'C:\\\\Users\\\\|/Users/[^/]+/|/home/[^/]+/' \
+            --include='*.md' --include='*.js' --include='*.yml' --include='*.yaml' \
+            --exclude-dir=.git --exclude-dir=.github --exclude-dir=node_modules .; then
+            echo "::error::Se encontraron rutas personales absolutas."
+            exit 1
+          fi
+          echo "OK: sin rutas personales."
+
+      - name: Verificar la infografía
+        run: test -s assets/flujo.svg
