@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1020" width="1200" height="1020" role="img" aria-labelledby="t d">
+  <title id="t">Briefs: arquitectura y flujo de producción</title>
+  <desc id="d">Cinco capas, un pipeline de siete etapas, el protocolo de una oleada y las reglas del método.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="0.55" stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#0EA5A4"/>
+    </linearGradient>
+    <linearGradient id="pipe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D9488"/>
+      <stop offset="0.5" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94A3B8"/>
+    </marker>
+    <style>
+      text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;fill:#0F172A}
+      .eyebrow{font-size:11px;font-weight:700;letter-spacing:2.4px;fill:#0F766E}
+      .h2{font-size:19px;font-weight:700}
+      .sub{font-size:12px;fill:#64748B}
+      .card-t{font-size:14px;font-weight:700}
+      .card-b{font-size:11px;fill:#475569}
+      .chip{font-size:10px;font-weight:700;letter-spacing:1.2px;fill:#0D9488}
+      .num{font-size:15px;font-weight:800;fill:#FFFFFF}
+      .step-t{font-size:12.5px;font-weight:700}
+      .step-b{font-size:9.5px;fill:#64748B}
+      .wave-t{font-size:11.5px;font-weight:700}
+      .wave-b{font-size:9px;fill:#64748B}
+      .rule-t{font-size:12px;font-weight:700}
+      .rule-b{font-size:10.5px;fill:#475569}
+    </style>
+  </defs>
+
+  <rect width="1200" height="1020" fill="url(#bg)"/>
+
+  <!-- ================= HEADER ================= -->
+  <rect x="0" y="0" width="1200" height="112" fill="url(#hero)"/>
+  <text x="48" y="50" style="font-size:30px;font-weight:800;fill:#FFFFFF;letter-spacing:-0.5px">Briefs</text>
+  <text x="48" y="78" style="font-size:14px;fill:#CCFBF1">Del libro a una guía de estudio visual, crítica y verificable.</text>
+  <text x="48" y="98" style="font-size:11px;fill:#99F6E4">Método editorial + plantillas + workflow de agentes + QA automatizado</text>
+  <g transform="translate(1000,30)">
+    <rect x="0" y="0" width="152" height="26" rx="13" fill="#FFFFFF" opacity="0.16"/>
+    <text x="76" y="18" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#FFFFFF">OpenCode · v3.0.0</text>
+    <rect x="0" y="36" width="152" height="26" rx="13" fill="#FFFFFF" opacity="0.16"/>
+    <text x="76" y="54" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#FFFFFF">MIT + CC BY 4.0</text>
+  </g>
+
+  <!-- ================= 1. CINCO CAPAS ================= -->
+  <text x="48" y="150" class="eyebrow">01 · ARQUITECTURA</text>
+  <text x="48" y="176" class="h2">Cinco capas, una responsabilidad cada una</text>
+  <text x="360" y="176" class="sub">Cada capa cambia por motivos distintos y se puede reemplazar sin reescribir las demás.</text>
+
+  <g filter="url(#sh)">
+    <!-- capa 1 -->
+    <rect x="48" y="194" width="211" height="128" rx="12" fill="#FFFFFF" stroke="#CCFBF1" stroke-width="1.5"/>
+    <rect x="48" y="194" width="211" height="5" rx="2.5" fill="#0D9488"/>
+    <text x="64" y="220" class="chip">CONOCIMIENTO</text>
+    <text x="64" y="242" class="card-t">Briefs</text>
+    <text x="64" y="262" class="card-b">Qué hacer y por qué.</text>
+    <text x="64" y="280" class="card-b">METODO · PLAYBOOK · QA</text>
+    <text x="64" y="296" class="card-b">PLANTILLAS 01–09</text>
+    <text x="64" y="314" class="card-b" style="fill:#0F766E;font-weight:600">Fuente única de verdad</text>
+
+    <!-- capa 2 -->
+    <rect x="275" y="194" width="211" height="128" rx="12" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.5"/>
+    <rect x="275" y="194" width="211" height="5" rx="2.5" fill="#2563EB"/>
+    <text x="291" y="220" class="chip" style="fill:#2563EB">PROCEDIMIENTO</text>
+    <text x="291" y="242" class="card-t">Skill</text>
+    <text x="291" y="262" class="card-b">Cuándo hacerlo y en qué orden.</text>
+    <text x="291" y="280" class="card-b">book-summarizer</text>
+    <text x="291" y="296" class="card-b">Apunta al método;</text>
+    <text x="291" y="314" class="card-b" style="fill:#2563EB;font-weight:600">no lo duplica</text>
+
+    <!-- capa 3 -->
+    <rect x="502" y="194" width="211" height="128" rx="12" fill="#FFFFFF" stroke="#EDE9FE" stroke-width="1.5"/>
+    <rect x="502" y="194" width="211" height="5" rx="2.5" fill="#7C3AED"/>
+    <text x="518" y="220" class="chip" style="fill:#7C3AED">CONTROL</text>
+    <text x="518" y="242" class="card-t">Agente principal</text>
+    <text x="518" y="262" class="card-b">Interpreta, reparte, integra.</text>
+    <text x="518" y="280" class="card-b">Arma briefs y corre gates.</text>
+    <text x="518" y="296" class="card-b">Único dueño de la voz</text>
+    <text x="518" y="314" class="card-b" style="fill:#7C3AED;font-weight:600">Orquestador</text>
+
+    <!-- capa 4 -->
+    <rect x="729" y="194" width="211" height="128" rx="12" fill="#FFFFFF" stroke="#FEF3C7" stroke-width="1.5"/>
+    <rect x="729" y="194" width="211" height="5" rx="2.5" fill="#D97706"/>
+    <text x="745" y="220" class="chip" style="fill:#B45309">EJECUCIÓN</text>
+    <text x="745" y="242" class="card-t">Subagentes</text>
+    <text x="745" y="262" class="card-b">Quién escribe y quién audita.</text>
+    <text x="745" y="280" class="card-b">brief-writer · 1 capítulo</text>
+    <text x="745" y="296" class="card-b">brief-reviewer · solo lectura</text>
+    <text x="745" y="314" class="card-b" style="fill:#B45309;font-weight:600">Sin estado compartido</text>
+
+    <!-- capa 5 -->
+    <rect x="956" y="194" width="196" height="128" rx="12" fill="#FFFFFF" stroke="#DCFCE7" stroke-width="1.5"/>
+    <rect x="956" y="194" width="196" height="5" rx="2.5" fill="#16A34A"/>
+    <text x="972" y="220" class="chip" style="fill:#15803D">VERIFICACIÓN</text>
+    <text x="972" y="242" class="card-t">Asserts y gates</text>
+    <text x="972" y="262" class="card-b">Si está bien, en números.</text>
+    <text x="972" y="280" class="card-b">Cobertura · llenado</text>
+    <text x="972" y="296" class="card-b">Solapamiento · fuente</text>
+    <text x="972" y="314" class="card-b" style="fill:#15803D;font-weight:600">0 fallos exigidos</text>
+  </g>
+
+  <!-- ================= 2. PIPELINE ================= -->
+  <text x="48" y="368" class="eyebrow">02 · PIPELINE</text>
+  <text x="48" y="394" class="h2">Siete etapas, tres gates humanos</text>
+  <text x="420" y="394" class="sub">La extensión se deriva del libro: 28–35 %, objetivo 30 %.</text>
+
+  <!-- connector -->
+  <line x1="88" y1="432" x2="1112" y2="432" stroke="url(#pipe)" stroke-width="3" opacity="0.25"/>
+
+  <g filter="url(#sh)">
+    <!-- step template: x positions 48 + i*161 -->
+    <!-- 1 -->
+    <rect x="48" y="412" width="149" height="96" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="70" cy="434" r="13" fill="#0D9488"/><text x="70" y="439" text-anchor="middle" class="num">1</text>
+    <text x="90" y="439" class="step-t">Reconocimiento</text>
+    <text x="62" y="461" class="step-b">Partes, capítulos,</text>
+    <text x="62" y="475" class="step-b">figuras y extensión</text>
+    <text x="62" y="494" class="step-b" style="fill:#94A3B8">impreso vs. PDF</text>
+
+    <!-- 2 -->
+    <rect x="209" y="412" width="149" height="96" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="231" cy="434" r="13" fill="#0F9EA0"/><text x="231" y="439" text-anchor="middle" class="num">2</text>
+    <text x="251" y="439" class="step-t">Mapa</text>
+    <text x="223" y="461" class="step-b">Tesis, estructura</text>
+    <text x="223" y="475" class="step-b">y presupuesto</text>
+    <text x="223" y="494" class="step-b" style="fill:#94A3B8">28–35 %</text>
+
+    <!-- 3 -->
+    <rect x="370" y="412" width="149" height="96" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="392" cy="434" r="13" fill="#0EA5A4"/><text x="392" y="439" text-anchor="middle" class="num">3</text>
+    <text x="412" y="439" class="step-t">Contrato</text>
+    <text x="384" y="461" class="step-b">Palabras y llenado</text>
+    <text x="384" y="475" class="step-b">por plantilla</text>
+    <text x="384" y="494" class="step-b" style="fill:#94A3B8">antes de escribir</text>
+
+    <!-- 4 -->
+    <rect x="531" y="412" width="149" height="96" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <circle cx="553" cy="434" r="13" fill="#2563EB"/><text x="553" y="439" text-anchor="middle" class="num">4</text>
+    <text x="573" y="439" class="step-t">Piloto</text>
+    <text x="545" y="461" class="step-b">Un capítulo completo</text>
+    <text x="545" y="475" class="step-b">con la estructura final</text>
+    <rect x="545" y="484" width="84" height="16" rx="8" fill="#DBEAFE"/>
+    <text x="587" y="496" text-anchor="middle" style="font-size:9px;font-weight:700;fill:#1D4ED8">GATE HUMANO</text>
+
+    <!-- 5 -->
+    <rect x="692" y="412" width="149" height="96" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="714" cy="434" r="13" fill="#3B82F6"/><text x="714" y="439" text-anchor="middle" class="num">5</text>
+    <text x="734" y="439" class="step-t">Oleadas</text>
+    <text x="706" y="461" class="step-b">2–3 capítulos</text>
+    <text x="706" y="475" class="step-b">en paralelo</text>
+    <text x="706" y="494" class="step-b" style="fill:#94A3B8">handoff por capítulo</text>
+
+    <!-- 6 -->
+    <rect x="853" y="412" width="149" height="96" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <circle cx="875" cy="434" r="13" fill="#6366F1"/><text x="875" y="439" text-anchor="middle" class="num">6</text>
+    <text x="895" y="439" class="step-t">Integración</text>
+    <text x="867" y="461" class="step-b">Glosario, figuras</text>
+    <text x="867" y="475" class="step-b">y referencias</text>
+    <rect x="867" y="484" width="84" height="16" rx="8" fill="#DBEAFE"/>
+    <text x="909" y="496" text-anchor="middle" style="font-size:9px;font-weight:700;fill:#1D4ED8">GATE OLEADA</text>
+
+    <!-- 7 -->
+    <rect x="1014" y="412" width="138" height="96" rx="10" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5"/>
+    <circle cx="1036" cy="434" r="13" fill="#D97706"/><text x="1036" y="439" text-anchor="middle" class="num">7</text>
+    <text x="1056" y="439" class="step-t">QA y PDF</text>
+    <text x="1028" y="461" class="step-b">Asserts, QA visual</text>
+    <text x="1028" y="475" class="step-b">y entrega</text>
+    <text x="1028" y="494" class="step-b" style="fill:#B45309;font-weight:600">gate final</text>
+  </g>
+
+  <!-- ================= 3. OLEADA ================= -->
+  <text x="48" y="556" class="eyebrow">03 · DENTRO DE UNA OLEADA</text>
+  <text x="48" y="582" class="h2">Freeze → Brief → Escritura → Handoff → Revisión → Integración → Gate</text>
+
+  <g filter="url(#sh)">
+    <!-- freeze -->
+    <rect x="48" y="604" width="128" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="112" y="628" text-anchor="middle" class="wave-t">Freeze</text>
+    <text x="112" y="646" text-anchor="middle" class="wave-b">contrato, glosario,</text>
+    <text x="112" y="659" text-anchor="middle" class="wave-b">diseño y figs.js</text>
+    <text x="112" y="678" text-anchor="middle" class="wave-b" style="fill:#0F766E;font-weight:600">no cambia nada</text>
+
+    <text x="184" y="652" text-anchor="middle" style="font-size:16px;fill:#94A3B8">→</text>
+
+    <!-- brief -->
+    <rect x="196" y="604" width="128" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="260" y="628" text-anchor="middle" class="wave-t">Brief 08</text>
+    <text x="260" y="646" text-anchor="middle" class="wave-b">uno por capítulo</text>
+    <text x="260" y="659" text-anchor="middle" class="wave-b">autocontenido</text>
+    <text x="260" y="678" text-anchor="middle" class="wave-b" style="fill:#0F766E;font-weight:600">sin brief no se lanza</text>
+
+    <text x="332" y="652" text-anchor="middle" style="font-size:16px;fill:#94A3B8">→</text>
+
+    <!-- writers -->
+    <rect x="344" y="596" width="214" height="102" rx="10" fill="#FFFDF5" stroke="#FDE68A" stroke-width="1.5"/>
+    <text x="451" y="618" text-anchor="middle" class="wave-t">Escritura en paralelo</text>
+    <rect x="358" y="628" width="60" height="24" rx="6" fill="#FEF3C7"/>
+    <text x="388" y="644" text-anchor="middle" style="font-size:9px;font-weight:700;fill:#92400E">writer 1</text>
+    <rect x="424" y="628" width="60" height="24" rx="6" fill="#FEF3C7"/>
+    <text x="454" y="644" text-anchor="middle" style="font-size:9px;font-weight:700;fill:#92400E">writer 2</text>
+    <rect x="490" y="628" width="60" height="24" rx="6" fill="#FEF3C7"/>
+    <text x="520" y="644" text-anchor="middle" style="font-size:9px;font-weight:700;fill:#92400E">writer 3</text>
+    <text x="451" y="674" text-anchor="middle" class="wave-b">un archivo por escritor</text>
+    <text x="451" y="687" text-anchor="middle" class="wave-b">no tocan build ni figs.js</text>
+
+    <text x="566" y="652" text-anchor="middle" style="font-size:16px;fill:#94A3B8">→</text>
+
+    <!-- handoff -->
+    <rect x="578" y="604" width="122" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="639" y="628" text-anchor="middle" class="wave-t">Handoff</text>
+    <text x="639" y="646" text-anchor="middle" class="wave-b">palabras, términos,</text>
+    <text x="639" y="659" text-anchor="middle" class="wave-b">figuras, preguntas</text>
+    <text x="639" y="678" text-anchor="middle" class="wave-b" style="fill:#0F766E;font-weight:600">plantilla 05 §9</text>
+
+    <text x="708" y="652" text-anchor="middle" style="font-size:16px;fill:#94A3B8">→</text>
+
+    <!-- review -->
+    <rect x="720" y="604" width="122" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="781" y="628" text-anchor="middle" class="wave-t">Revisión</text>
+    <text x="781" y="646" text-anchor="middle" class="wave-b">aceptar / corregir</text>
+    <text x="781" y="659" text-anchor="middle" class="wave-b">/ rechazar</text>
+    <text x="781" y="678" text-anchor="middle" class="wave-b" style="fill:#0F766E;font-weight:600">solo lectura</text>
+
+    <text x="850" y="652" text-anchor="middle" style="font-size:16px;fill:#94A3B8">→</text>
+
+    <!-- integration -->
+    <rect x="862" y="604" width="140" height="86" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="932" y="628" text-anchor="middle" class="wave-t">Integración</text>
+    <text x="932" y="646" text-anchor="middle" class="wave-b">glosario, figuras,</text>
+    <text x="932" y="659" text-anchor="middle" class="wave-b">referencias y voz</text>
+    <text x="932" y="678" text-anchor="middle" class="wave-b" style="fill:#0F766E;font-weight:600">una sola sesión</text>
+
+    <text x="1010" y="652" text-anchor="middle" style="font-size:16px;fill:#94A3B8">→</text>
+
+    <!-- gate -->
+    <rect x="1022" y="604" width="130" height="86" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+    <text x="1087" y="628" text-anchor="middle" class="wave-t">Gate</text>
+    <text x="1087" y="646" text-anchor="middle" class="wave-b">cobertura 100 %</text>
+    <text x="1087" y="659" text-anchor="middle" class="wave-b">asserts en verde</text>
+    <text x="1087" y="678" text-anchor="middle" class="wave-b" style="fill:#15803D;font-weight:600">abre la siguiente</text>
+  </g>
+
+  <!-- ================= 4. REGLAS ================= -->
+  <text x="48" y="744" class="eyebrow">04 · REGLAS QUE SOSTIENEN EL MÉTODO</text>
+  <text x="48" y="770" class="h2">La redacción se reparte; la voz, no</text>
+
+  <g filter="url(#sh)">
+    <rect x="48" y="790" width="356" height="90" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="74" cy="816" r="10" fill="#0D9488"/><text x="74" y="820" text-anchor="middle" style="font-size:11px;font-weight:800;fill:#fff">1</text>
+    <text x="94" y="821" class="rule-t">Un capítulo, un escritor, un archivo</text>
+    <text x="66" y="844" class="rule-b">Dos escritores sobre el mismo archivo</text>
+    <text x="66" y="860" class="rule-b">producen conflicto, no velocidad.</text>
+
+    <rect x="422" y="790" width="356" height="90" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="448" cy="816" r="10" fill="#2563EB"/><text x="448" y="820" text-anchor="middle" style="font-size:11px;font-weight:800;fill:#fff">2</text>
+    <text x="468" y="821" class="rule-t">La skill no crea agentes</text>
+    <text x="440" y="844" class="rule-b">Una skill es texto: indica cuándo usar</text>
+    <text x="440" y="860" class="rule-b">un agente, no lo instancia.</text>
+
+    <rect x="796" y="790" width="356" height="90" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="822" cy="816" r="10" fill="#7C3AED"/><text x="822" y="820" text-anchor="middle" style="font-size:11px;font-weight:800;fill:#fff">3</text>
+    <text x="842" y="821" class="rule-t">El revisor no revisa lo que escribió</text>
+    <text x="814" y="844" class="rule-b">La auditoría pierde sentido si el mismo</text>
+    <text x="814" y="860" class="rule-b">rol corrige y aprueba.</text>
+
+    <rect x="48" y="892" width="356" height="90" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="74" cy="918" r="10" fill="#D97706"/><text x="74" y="922" text-anchor="middle" style="font-size:11px;font-weight:800;fill:#fff">4</text>
+    <text x="94" y="923" class="rule-t">Oleadas de 2–3 capítulos</text>
+    <text x="66" y="946" class="rule-b">Lotes más grandes rompen la cuota y</text>
+    <text x="66" y="962" class="rule-b">convierten el gate en un cuello de botella.</text>
+
+    <rect x="422" y="892" width="356" height="90" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="448" cy="918" r="10" fill="#16A34A"/><text x="448" y="922" text-anchor="middle" style="font-size:11px;font-weight:800;fill:#fff">5</text>
+    <text x="468" y="923" class="rule-t">Secuencial es el default y el fallback</text>
+    <text x="440" y="946" class="rule-b">Si un subagente falla, ese capítulo se</text>
+    <text x="440" y="962" class="rule-b">escribe en secuencial. Sin reintentos en bucle.</text>
+
+    <rect x="796" y="892" width="356" height="90" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="822" cy="918" r="10" fill="#0F766E"/><text x="822" y="922" text-anchor="middle" style="font-size:11px;font-weight:800;fill:#fff">6</text>
+    <text x="842" y="923" class="rule-t">El escritor especifica; el integrador implementa</text>
+    <text x="814" y="946" class="rule-b">Así figs.js tiene un solo dueño y la</text>
+    <text x="814" y="962" class="rule-b">biblioteca de figuras no se rompe.</text>
+  </g>
+
+  <text x="1148" y="1004" text-anchor="end" style="font-size:9px;fill:#94A3B8">Briefs · damianquevedo2000-stack · v3.0.0</text>
+</svg>
