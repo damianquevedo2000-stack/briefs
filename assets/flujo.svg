@@ -57,7 +57,6 @@
   <!-- ================= 1. CINCO CAPAS ================= -->
   <text x="48" y="150" class="eyebrow">01 · ARQUITECTURA</text>
   <text x="48" y="176" class="h2">Cinco capas, una responsabilidad cada una</text>
-  <text x="360" y="176" class="sub">Cada capa cambia por motivos distintos y se puede reemplazar sin reescribir las demás.</text>
 
   <g filter="url(#sh)">
     <!-- capa 1 -->
